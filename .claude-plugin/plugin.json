@@ -12,7 +12,5 @@
       "type": "http",
       "url": "https://mcp.droseraseo.com/mcp"
     }
-  },
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.droseraseo.com/en/privacy"
+  }
 }
