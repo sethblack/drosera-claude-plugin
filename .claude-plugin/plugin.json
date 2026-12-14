@@ -1,0 +1,16 @@
+{
+  "name": "drosera-seo",
+  "displayName": "Drosera SEO",
+  "version": "1.0.0",
+  "description": "Audit public websites with Drosera SEO. Check a page, run a managed crawl, and compare crawl findings.",
+  "author": {
+    "name": "Fiscus Technology, LLC"
+  },
+  "homepage": "https://www.droseraseo.com/en/mcp",
+  "mcpServers": {
+    "drosera-seo": {
+      "type": "http",
+      "url": "https://mcp.droseraseo.com/mcp"
+    }
+  }
+}
