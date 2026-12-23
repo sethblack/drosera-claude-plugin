@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sethblack/drosera-seo",
+  "title": "Drosera SEO",
+  "description": "Hosted technical SEO crawls, page-level findings, and crawl comparisons for AI assistants.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.droseraseo.com/en/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.droseraseo.com/mcp"
+    }
+  ]
+}
